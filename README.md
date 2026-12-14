@@ -31,7 +31,7 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[Chiliz Chain v2](https://github.com/chiliz-chain/v2)** | The Chiliz Chain v2 node client together with its genesis system contracts for staking, governance, rewards and tokenomics. | Go, Solidity, Docker |
+| **[Chiliz Chain v2](https://github.com/chiliz-chain/v2)** · [website](https://www.chilizchain.com/) · [explorer](https://chiliscan.com/) | The Chiliz Chain v2 node client together with its genesis system contracts for staking, governance, rewards and tokenomics. | Go, Solidity, Docker |
 | **[0x settler](https://github.com/Sagar133/0x)** · [live demo](https://sagar133.github.io/0x/) | A small settlement contract modeled on 0x Settler: sign one Permit2 message, the settler swaps through a Uniswap V3 pool and pulls your tokens only inside the pool's callback. Includes gas benchmarks and a deep dive on the assembly. | Solidity, Foundry, Permit2, Uniswap V3 |
 | **[rwa-standards](https://github.com/Sagar133/rwa-standards)** · [live demo](https://sagar133.github.io/rwa-standards/) | One RWA portfolio (stocks, land, rented storage buildings) tokenized under ERC-7943, ERC-3643, ERC-1400, ERC-4626/7540 and Solana Token-2022, with a side-by-side comparison. | Solidity, Rust, TypeScript |
 | **[quantum-signing-threat](https://github.com/Sagar133/quantum-signing-threat)** · [live demo](https://sagar133.github.io/quantum-signing-threat/) | Shows how your public key leaks from every signed Ethereum transaction, plus a password-owned smart account as a first defence against quantum attacks. | Solidity, Foundry, JavaScript |
