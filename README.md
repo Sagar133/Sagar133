@@ -13,7 +13,7 @@
 
 ### What I work on
 
-- **Production protocols:** audited contracts shipped on Chiliz Chain and MahaDAO governance
+- **Production protocols:** audited Chiliz Chain genesis contracts (staking, governance, rewards, tokenomics) and MahaDAO governance
 - **EVM smart contracts:** settlement, permit-based approvals, token standards, gas-optimised Solidity and inline assembly
 - **Real-world assets:** compliant security tokens and vault standards across EVM chains and Solana
 - **Wallet security:** what signed transactions leak, and smart-account defences against quantum attacks
@@ -23,7 +23,7 @@
 
 | Project | What I built | Security audits |
 | --- | --- | --- |
-| **[Chiliz Chain](https://docs.chiliz.com/learn/about-chiliz-chain/security-audits)** | Smart contracts for Chiliz Chain, the sports and fan-token L1, including the on-chain oracle contracts (`OracleFactory`, `PriceFeed`) | [Halborn: Chiliz audits](https://www.halborn.com/audits/chiliz) · [Oracle Contracts](https://www.halborn.com/audits/chiliz/oracle-contracts-40e905) · [Chiliz audit list](https://docs.chiliz.com/learn/about-chiliz-chain/security-audits) |
+| **[Chiliz Chain](https://docs.chiliz.com/learn/about-chiliz-chain/security-audits)** | Genesis system contracts for Chiliz Chain, the sports and fan-token L1: staking, governance, rewards and tokenomics, plus the on-chain oracle contracts (`OracleFactory`, `PriceFeed`) | [Halborn: Chiliz audits](https://www.halborn.com/audits/chiliz) · [Oracle Contracts](https://www.halborn.com/audits/chiliz/oracle-contracts-40e905) · [Chiliz audit list](https://docs.chiliz.com/learn/about-chiliz-chain/security-audits) |
 | **[MahaDAO](https://skynet.certik.com/projects/mahadao)** | Governance contracts for MahaDAO, the protocol behind the ARTH stablecoin | [CertiK audit](https://skynet.certik.com/projects/mahadao) · [Announcement](https://medium.com/mahadao/certik-completes-mahadao-smart-contract-audit-d8664034f3a7) |
 
 ### Featured projects
