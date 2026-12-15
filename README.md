@@ -14,6 +14,7 @@
 ### What I work on
 
 - **Production protocols:** audited Chiliz Chain genesis contracts (staking, governance, rewards, tokenomics), the Socios.com non-custodial account-abstraction wallet, and MahaDAO governance
+- **Onchain backends and APIs:** transaction decoding, call-trace analysis and replay for DeFi trading
 - **EVM smart contracts:** settlement, permit-based approvals, token standards, gas-optimised Solidity and inline assembly
 - **Real-world assets:** compliant security tokens and vault standards across EVM chains and Solana
 - **Wallet security:** what signed transactions leak, and smart-account defences against quantum attacks
@@ -31,6 +32,7 @@
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| **[fillwatch](https://github.com/Sagar133/fillwatch)** | Explains why a 0x Settler trade failed onchain. It decodes the route, finds the failing call in the trace, checks the wallet's state before the block, and replays the trade to test what would have changed the outcome. It returns a diagnosis code, who has to act, a fix and onchain evidence. Tested on every failed Settler transaction in ~500 mainnet blocks. CLI, HTTP API and web page. | TypeScript, viem, Hono, EVM traces |
 | **[Chiliz Chain v2](https://github.com/chiliz-chain/v2)** · [website](https://www.chilizchain.com/) · [explorer](https://chiliscan.com/) | The Chiliz Chain v2 node client together with its genesis system contracts for staking, governance, rewards and tokenomics. | Go, Solidity, Docker |
 | **[0x settler](https://github.com/Sagar133/0x)** · [live demo](https://sagar133.github.io/0x/) | A small settlement contract modeled on 0x Settler: sign one Permit2 message, the settler swaps through a Uniswap V3 pool and pulls your tokens only inside the pool's callback. Includes gas benchmarks and a deep dive on the assembly. | Solidity, Foundry, Permit2, Uniswap V3 |
 | **[rwa-standards](https://github.com/Sagar133/rwa-standards)** · [live demo](https://sagar133.github.io/rwa-standards/) | One RWA portfolio (stocks, land, rented storage buildings) tokenized under ERC-7943, ERC-3643, ERC-1400, ERC-4626/7540 and Solana Token-2022, with a side-by-side comparison. | Solidity, Rust, TypeScript |
