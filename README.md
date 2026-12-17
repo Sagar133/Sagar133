@@ -24,7 +24,8 @@
 
 | Project | What I built | Security audits |
 | --- | --- | --- |
-| **[Chiliz Chain](https://docs.chiliz.com/learn/about-chiliz-chain/security-audits)** | Genesis system contracts for Chiliz Chain, the sports and fan-token L1: staking, governance, rewards and tokenomics, plus the on-chain oracle contracts (`OracleFactory`, `PriceFeed`) | [Halborn: Chiliz audits](https://www.halborn.com/audits/chiliz) · [Oracle Contracts](https://www.halborn.com/audits/chiliz/oracle-contracts-40e905) · [Chiliz audit list](https://docs.chiliz.com/learn/about-chiliz-chain/security-audits) |
+| **[Chiliz Chain](https://docs.chiliz.com/learn/about-chiliz-chain/security-audits)** | Genesis system contracts for Chiliz Chain, the sports and fan-token L1: staking, governance, rewards and tokenomics | [Halborn: Chiliz audits](https://www.halborn.com/audits/chiliz) · [Chiliz audit list](https://docs.chiliz.com/learn/about-chiliz-chain/security-audits) |
+| **Chiliz Price Oracle** · [docs](https://docs.chiliz.com/develop/advanced/get-asset-and-fan-token-prices/reading-prices#step-1-find-the-oracle-address) · [live tracker](https://price-oracle-tracker.vercel.app/?network=mainnet) | On-chain price oracle contracts for Chiliz Chain (`OracleFactory`, `PriceFeed`) that publish asset and fan-token prices for dApps to read, plus a live tracker of the feeds on mainnet | [Halborn: Oracle Contracts](https://www.halborn.com/audits/chiliz/oracle-contracts-40e905) |
 | **[Socios.com](https://www.socios.com/)** | Non-custodial wallet built on account abstraction (smart-contract accounts) for the Socios.com fan-token app on Chiliz Chain | — |
 | **[MahaDAO](https://skynet.certik.com/projects/mahadao)** | Governance contracts for MahaDAO, the protocol behind the ARTH stablecoin | [CertiK audit](https://skynet.certik.com/projects/mahadao) · [Announcement](https://medium.com/mahadao/certik-completes-mahadao-smart-contract-audit-d8664034f3a7) |
 
