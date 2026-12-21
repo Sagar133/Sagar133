@@ -42,6 +42,12 @@
 | **[quantum-signing-threat](https://github.com/Sagar133/quantum-signing-threat)** · [live demo](https://sagar133.github.io/quantum-signing-threat/) | Shows how your public key leaks from every signed Ethereum transaction, plus a password-owned smart account as a first defence against quantum attacks. | Solidity, Foundry, JavaScript |
 | **[RPG-Solidity-Game](https://github.com/Sagar133/RPG-Solidity-Game)** | An on-chain RPG dungeon adventure powered by Chainlink VRF. | Solidity, Chainlink, Phaser |
 
+### Open-source contributions
+
+| Project | What I contributed | Stack |
+| --- | --- | --- |
+| **[problems-of-life](https://github.com/tinyhumansai/problems-of-life)** · [my merged PRs](https://github.com/tinyhumansai/problems-of-life/pulls?q=is%3Apr+author%3ASagar133+is%3Amerged) | Seven merged pull requests, mostly on the checker that reviews new scientific problems before they are published. It now refuses goals that have a counterexample ([#140](https://github.com/tinyhumansai/problems-of-life/pull/140), which caught 12 false goals among the 73 I tested) and goals that fail their own example ([#116](https://github.com/tinyhumansai/problems-of-life/pull/116)). | Python, GitHub Actions |
+
 ### Tech stack
 
 <p>
