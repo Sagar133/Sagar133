@@ -5,6 +5,7 @@
 </p>
 
 <p align="center">
+  <a href="https://sagarbehara.com/"><img src="https://img.shields.io/badge/Portfolio-sagarbehara.com-FF8168?style=flat" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/sagarbehara/"><img src="https://img.shields.io/badge/LinkedIn-sagarbehara-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <img src="https://img.shields.io/badge/Based%20in-India-555?style=flat" alt="India"/>
 </p>
