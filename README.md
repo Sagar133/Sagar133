@@ -35,6 +35,7 @@
 | Project | What I contributed | Stack |
 | --- | --- | --- |
 | **[problems-of-life](https://github.com/tinyhumansai/problems-of-life)** · [my merged PRs](https://github.com/tinyhumansai/problems-of-life/pulls?q=is%3Apr+author%3ASagar133+is%3Amerged) | Eight merged pull requests, mostly on the checker that reviews new scientific problems before they are published. It now refuses goals that have a counterexample ([#140](https://github.com/tinyhumansai/problems-of-life/pull/140), which caught 12 false goals among the 73 I tested) and goals that fail their own example ([#116](https://github.com/tinyhumansai/problems-of-life/pull/116)). | Python, GitHub Actions |
+| **[Tether WDK: EIP-7702 gasless wallet](https://github.com/tetherto/wdk-wallet-evm-7702-gasless)** · [#107](https://github.com/tetherto/wdk-wallet-evm-7702-gasless/pull/107) | Security fix to Tether's Wallet Development Kit, merged. The wallet signs typed data as the user's own address, so signing an ERC-4337 user operation's typed data authorised that operation without any of the paymaster or fee checks. `signTypedData` now refuses user operations, for EntryPoint v0.8 and v0.9. | JavaScript, ERC-4337, EIP-7702, EIP-712 |
 
 ### Featured projects
 
