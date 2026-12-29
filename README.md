@@ -14,7 +14,7 @@
 
 ### What I work on
 
-- **Production protocols:** audited Chiliz Chain genesis contracts (staking, governance, rewards, tokenomics), the Socios.com non-custodial account-abstraction wallet, and MahaDAO governance
+- **Production protocols:** worked on the Chiliz Chain genesis contracts (staking, governance, rewards, tokenomics), and built the Socios.com non-custodial account-abstraction wallet and MahaDAO governance. External audits by CertiK and Halborn are linked below.
 - **Onchain backends and APIs:** transaction decoding, call-trace analysis and replay for DeFi trading
 - **EVM smart contracts:** settlement, permit-based approvals, token standards, gas-optimised Solidity and inline assembly
 - **Real-world assets:** compliant security tokens and vault standards across EVM chains and Solana
